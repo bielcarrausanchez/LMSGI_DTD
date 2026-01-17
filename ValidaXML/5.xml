@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE note SYSTEM "5.dtd">
+<cataleg_musica>
+    <llista_artistes>
+           <artista id="artist1">
+            <nom>AC/DC</nom>
+            <pais>Australia</pais>
+            <genere>Hard Rock</genere>
+        </artista>
+        <artista id="artist2">
+            <nom>Daft Punk</nom>
+            <pais>França</pais>
+            <genere>Electronica</genere>
+        </artista>
+        <artista id="artist3">
+            <nom>Tears for Fears</nom>
+            <pais>Regne Unit</pais>
+            <genere>Tot tipus</genere>
+        </artista>
+    </llista_artistes>
+        <llista_albumes>
+        <album id="alb1">
+            <titol>Dirty Deeds Done Dirt Cheap</titol>
+            <any>1976</any>
+            <artistes>
+                <artista_ref ref="artista1"/>
+                <artista_ref ref="artista2"/>
+                <artista_ref ref="artista3"/>
+            </artistes>
+        </album>    
+        <album id="alb2">
+            <titol>Human After All</titol>
+            <any>2005</any>
+            <artistes>
+                <artista_ref ref="artista1"/>
+                <artista_ref ref="artista2"/>
+                <artista_ref ref="artista3"/>
+            </artistes>
+        </album>
+        <album id="alb3">
+            <titol>The Seeds of Love</titol>
+            <any>1989</any>
+            <artistes>
+                <artista_ref ref="artista1"/>
+                <artista_ref ref="artista2"/>
+                <artista_ref ref="artista3"/>
+            </artistes>
+        </album>
+    </llista_albumes>
+    <llista_recomanacions_albumes>
+        <recomanacio ref="alb1"/>
+        <recomanacio ref="alb2"/>
+        <recomanacio ref="alb3"/>
+    </llista_recomanacions_albumes>
+</cataleg_musica>
